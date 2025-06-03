@@ -1,5 +1,3 @@
-# Architecture Design
-
 **Core language:** Python only
 
 **ML Backend Support:** PyTorch-only (for now)
