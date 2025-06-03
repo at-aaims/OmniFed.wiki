@@ -8,11 +8,9 @@
   - e.g.: national laboratories, hospitals, banks, universities, etc.
 - Should seamlessly support Cross-Device (Cross-User) scenarios through configuration.
 
----
-
 ## Topology
 
-#### Design Goals
+#### Design Goals:
 
 - **Flexible & Configurable** to support a wide range of topologies
 - **Extensible** to custom specialized topologies enabling diverse use-cases
@@ -24,7 +22,7 @@ Why?
 - Implementing complex topologies often remains complex in existing frameworks
 - Potential to simplify and streamline this process
 
-#### Core Implementation
+#### Core Implementation:
 
 Support any topology pattern, including but not limited to:
 
@@ -33,7 +31,7 @@ Support any topology pattern, including but not limited to:
 - Decentralized: P2P communication between clients
 - Others: star, ring, etc.
 
-#### Future Extensions
+#### Future Extensions:
 
 - Client-driven **centralized** approaches (vs. traditional server-driven patterns)
   - clients may have different schedules, computational availability, or data update frequencies.
@@ -41,23 +39,21 @@ Support any topology pattern, including but not limited to:
   - clients can engage when it's most beneficial for them rather than being bound to server-imposed schedules.
 - Dynamic topology reconfiguration during training?
 
----
-
 ## Communication
 
-#### Design Goals
+#### Design Goals:
 
 - Configuration-driven protocol selection without requiring code changes
 - Extensibility through abstract interfaces to support diverse implementations
 
-#### Core Implementation
+#### Core Implementation:
 
 - Built-in implementations for common protocols
   - gRPC
   - MPI
 - Flexible support through extensible abstract interface and configuration file
 
-#### Future Extensions
+#### Future Extensions:
 
 Communication optimization strategies:
 
@@ -68,35 +64,31 @@ Communication optimization strategies:
 - Communication frequency adaptation
 - Bandwidth optimization strategies
 
----
-
 ## Algorithm Support
 
-#### Design Goals
+#### Design Goals:
 
 - Create modular, well-documented algorithm implementations
 - Support customization and extension of algorithms
 
-#### Core Implementation
+#### Core Implementation:
 
 - Include several built-in implementations for major SOTA algorithms
   - E.g.: FedAvg, FedProx, SCAFFOLD, FedMom, DiLoCo, etc.
 
-#### Future Extensions
+#### Future Extensions:
 
 - Provide more built-in implementations:
   - E.g.: FedOpt (FedAdagrad, FedAdam, FedYogi), FedDyn, FedNova, FedBN, etc.
 
----
-
 ## Async-FL Support
 
-#### Design Goals
+#### Design Goals:
 
 - Architecture design should inherently support future asynchronous FL paradigms without structural limitations
 - Enable future integration of async-FL techniques through extensible interfaces
 
-#### Core Implementation
+#### Core Implementation:
 
 - Base implementation focused on synchronous FL with modular aggregation interfaces
 - Initial straggler mitigation support through configurable tolerance mechanisms, including:
@@ -104,43 +96,39 @@ Communication optimization strategies:
   - **Threshold-based aggregation:** Proceed after receiving updates from a configurable percentage of clients.
 - Extensible plugin-based architecture for aggregation strategies to facilitate future asynchronous implementations.
 
-#### Future Extensions
+#### Future Extensions:
 
 - More straggler-mitigation techniques:
   - E.g.: OmniLearn and others
 - Full support for asynchronous federated learning paradigms.
 
----
-
 ## Simulation
 
-#### Design Goals
+#### Design Goals:
 
 - Support for varying scales of deployment
 
-#### Core Implementation
+#### Core Implementation:
 
 - Support for single-machine/single-node simulation
 - Multi-process execution with GPU support
 - Configurable client behavior and network conditions
 
-#### Future Extensions
+#### Future Extensions:
 
 - Distributed multi-node/cluster simulation (e.g., Ray, SLURM)
 - Heterogeneous simulation with varying device capabilities
 - Realistic network condition simulation
 
----
-
 ## Security & Privacy Capabilities
 
-#### Design Goals
+#### Design Goals:
 
 - Provide modular privacy-enhancing technologies that can be combined as needed
 - Support integration with established privacy libraries
 - Enable configurable privacy levels based on deployment requirements
 
-#### Core Implementation
+#### Core Implementation:
 
 - Differential Privacy
   - Integration with established DP libraries
@@ -148,7 +136,7 @@ Communication optimization strategies:
 - Homomorphic Encryption
   - Integration with established HE libraries
 
-#### Future Extensions
+#### Future Extensions:
 
 - Advanced privacy-preserving techniques
   - Masking techniques
@@ -156,8 +144,6 @@ Communication optimization strategies:
   - Secure multi-party computation
 - Privacy budget management
 - Adaptive privacy mechanisms
-
----
 
 ## Miscellaneous Considerations and Future Extensions
 
