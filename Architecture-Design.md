@@ -81,6 +81,7 @@ Communication optimization strategies:
 - Provide more built-in implementations:
   - E.g.: FedOpt (FedAdagrad, FedAdam, FedYogi), FedDyn, FedNova, FedBN, etc.
 
+<!--
 ## Async-FL Support
 
 **Design Goals:**
@@ -95,6 +96,7 @@ Communication optimization strategies:
   - **Fixed timeouts:** Proceed after predetermined waiting periods.
   - **Threshold-based aggregation:** Proceed after receiving updates from a configurable percentage of clients.
 - Extensible plugin-based architecture for aggregation strategies to facilitate future asynchronous implementations.
+-->
 
 **Future Extensions:**
 
