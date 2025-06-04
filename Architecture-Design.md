@@ -75,11 +75,18 @@ Communication optimization strategies:
 
 - Include several built-in implementations for major SOTA algorithms
   - E.g.: FedAvg, FedProx, SCAFFOLD, FedMom, DiLoCo, etc.
+- Extensible plugin-based architecture for aggregation strategies to facilitate future asynchronous implementations.
+- Initial straggler mitigation support through configurable tolerance mechanisms, including:
+  - **Fixed timeouts:** Proceed after predetermined waiting periods.
+  - **Threshold-based aggregation:** Proceed after receiving updates from a configurable percentage of clients.
 
 **Future Extensions:**
 
 - Provide more built-in implementations:
   - E.g.: FedOpt (FedAdagrad, FedAdam, FedYogi), FedDyn, FedNova, FedBN, etc.
+- More straggler-mitigation techniques:
+  - E.g.: OmniLearn and others
+- Full support for asynchronous federated learning paradigms.
 
 <!--
 ## Async-FL Support
@@ -96,13 +103,14 @@ Communication optimization strategies:
   - **Fixed timeouts:** Proceed after predetermined waiting periods.
   - **Threshold-based aggregation:** Proceed after receiving updates from a configurable percentage of clients.
 - Extensible plugin-based architecture for aggregation strategies to facilitate future asynchronous implementations.
--->
 
 **Future Extensions:**
 
 - More straggler-mitigation techniques:
   - E.g.: OmniLearn and others
 - Full support for asynchronous federated learning paradigms.
+
+-->
 
 ## Simulation
 
