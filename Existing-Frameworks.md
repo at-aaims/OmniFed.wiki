@@ -77,6 +77,21 @@
 
 ---
 
+### APPLE pfl (private federated learning)
+
+- **GitHub URL**: <https://github.com/apple/pfl-research>
+- **Stars**: 326
+- **Contributors**: 11
+- **Latest Version**: 0.3.0
+- **Release Date**: 2025-05-28
+- **Status**: ✅ Active
+
+**Links:**
+
+- [ ] <https://apple.github.io/pfl-research/>
+
+---
+
 ### FATE
 
 - **GitHub URL**: <https://github.com/FederatedAI/FATE>
