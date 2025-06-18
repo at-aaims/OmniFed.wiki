@@ -24,8 +24,8 @@
 
 ## Decentralized Variants
 
-| **Variant**         | **Communication Flow**                             | **Connectivity Pattern**           | **Primary Use Cases**               |
-| ------------------- | -------------------------------------------------- | ---------------------------------- | ----------------------------------- |
-| **Full Mesh**       | Every peer directly communicates with all others ↔ | Complete graph                     | Small-scale research, blockchain FL |
-| **Partial Mesh**    | Each peer communicates with a fixed subset ↔       | Degree-k graph                     | Institutional federations           |
-| **Gossip Protocol** | Peers exchange with randomly selected neighbors ↔  | Dynamic, probabilistic connections | Large-scale FL, high-churn networks |
+| **Variant**         | **Communication Flow**                           | **Connectivity Pattern**           | **Primary Use Cases**               |
+| ------------------- | ------------------------------------------------ | ---------------------------------- | ----------------------------------- |
+| **Full Mesh**       | Every peer directly communicates with all others | Complete graph                     | Small-scale research, blockchain FL |
+| **Partial Mesh**    | Each peer communicates with a fixed subset       | Degree-k graph                     | Institutional federations           |
+| **Gossip Protocol** | Peers exchange with randomly selected neighbors  | Dynamic, probabilistic connections | Large-scale FL, high-churn networks |
