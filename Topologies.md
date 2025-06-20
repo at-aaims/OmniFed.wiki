@@ -34,7 +34,7 @@
 | **Primary Use Cases**  | Homogeneous datacenter clusters             | Heterogeneous institutions (e.g., academic alliances) | Volatile edge networks, decentralized mesh overlays |
 
 
-### Decentralized Variants (transposed)
+### Decentralized Variants
 
 | **Attribute**          | *Full Mesh*                               | *Partial Mesh*                                  | *Gossip Protocol*                         |
 | ---------------------- | ----------------------------------------- | ----------------------------------------------- | ----------------------------------------- |
