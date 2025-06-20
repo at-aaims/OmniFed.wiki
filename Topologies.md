@@ -41,10 +41,9 @@
 | **Communication Flow** | Each peer ↔ every other peer (all-to-all) | Each peer ↔ *k* neighbors (fixed subset)        | Peers randomly ↔ other peers per round    |
 | **Coordination Model** | Fully decentralized consensus             | Local consensus protocols                       | Probabilistic distributed control         |
 | **Synchronization**    | **Async**                                 | **Async**                                       | **Async**                                 |
-| **Fault Tolerance**    | Resilient but scalability-limited¹        | Redundant; tolerates partial loss²              | High resilience via stochastic redundancy |
+| **Fault Tolerance**    | Resilient but scalability-limited[^1]     | Redundant; tolerates partial loss[^2]           | High resilience via stochastic redundancy |
 | **Primary Use Cases**  | Academic research, secure blockchain FL   | Institutional P2P learning (e.g., consortia FL) | Large-scale FL (mobile, sensor networks)  |
 
-**Footnotes:**
+[^1] Full Mesh: Requires **O(n²)** links; practical scale tops out at **a few hundred** peers.
 
-1. Full Mesh: Requires **O(n²)** links; practical scale tops out at **a few hundred** peers.
-2. Partial Mesh: Resilience increases with chosen neighbor count *k* and overall network diameter.
+[^2] Partial Mesh: Resilience increases with chosen neighbor count *k* and overall network diameter.
