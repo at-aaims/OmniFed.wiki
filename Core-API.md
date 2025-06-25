@@ -1,5 +1,3 @@
-# Core API
-
 The central, modular components that form the backbone of the FLORA framework.
 
 ## Engine
