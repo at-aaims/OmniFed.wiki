@@ -1,4 +1,4 @@
-**FLORA** (Federated Learning Open Research Architecture) 
+**FLORA** (Federated Learning Open Research Architecture)
 is an open‑source framework for building, experimenting with, and deploying federated learning systems.
 
 ## Highlights
@@ -7,3 +7,4 @@ is an open‑source framework for building, experimenting with, and deploying fe
 - Config‑driven workflows
 - Extensible
 
+---
