@@ -1,21 +1,21 @@
 ## Design Principles
 
-- **Composability over monolithic design**  
+**Composability over monolithic design**  
     Every major component is encapsulated in its own class. Interfaces are small and well defined, making it easy to extend or replace components.
 
-- **Config‑driven execution**  
+**Config‑driven execution**  
     Experiments are defined via Hydra YAML configs. Default values provide sensible behavior out of the box, but any parameter can be overridden via command‑line flags. This promotes reproducibility and clarity.
 
-- **Research‑friendliness**  
+**Research‑friendliness**  
     Hooks let you inject custom logic at many points in the federated learning lifecycle. This makes it easy to implement new algorithms or privacy mechanisms without editing the core engine.
 
-- **Backend‑agnostic communication**  
+**Backend‑agnostic communication**  
     Communicators abstract away the underlying transport (PyTorch distributed, gRPC, ...). Algorithms and nodes don’t care how data is moved—as long as a communicator supports broadcast and aggregation, it can be plugged in.
 
-- **Separation of concerns**  
+**Separation of concerns**  
     Models are separate from algorithms; algorithms are separate from topologies. Data handling lives in DataModules. Each class does one job well, which reduces coupling and bugs.
 
-## Core components 
+## Core components
 
 | Component        | Responsibilities                                                                                |
 | ---------------- | ----------------------------------------------------------------------------------------------- |
