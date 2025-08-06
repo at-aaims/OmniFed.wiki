@@ -1,6 +1,6 @@
-# FLUX Federated Learning Framework
+# FLEX Federated Learning Framework
 
-FLUX is a federated learning framework built on Ray and Hydra for distributed training experiments.
+FLEX is a federated learning framework built on Ray and Hydra for distributed training experiments.
 
 ## Core Capabilities
 
@@ -14,7 +14,7 @@ FLUX is a federated learning framework built on Ray and Hydra for distributed tr
 
 ```bash
 git clone https://github.com/sahiltyagi4/FLUX.git
-cd FLUX
+cd FLEX
 
 pip install -r requirements.txt
 ./main.sh --config-name test_fedavg_centralized_torchdist
