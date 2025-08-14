@@ -1,12 +1,12 @@
 # Quick Start
 
-Run your first federated learning experiment with FLUX.
+Run your first federated learning experiment with OmniFed.
 
 ## Installation
 
 ```bash
-git clone https://github.com/AAIMS/FLUX.git
-cd FLUX
+git clone https://github.com/AAIMS/OmniFed.git
+cd OmniFed
 
 pip install -r requirements.txt
 ```

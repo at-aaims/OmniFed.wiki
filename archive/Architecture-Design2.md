@@ -28,16 +28,13 @@
 ### Interactions at a Glance
 
 1. **Initialization:** `main.py` uses Hydra to parse the config and instantiate an `Engine`.
-2. **Topology creation:** The Engine asks the topology to `configure_nodes`, which returns a list of node configs (IDs, algorithms, models, data, communicators).
+2. **Topology setup:** The Engine calls `topology.setup()`, which creates node configurations via `_setup()`.
 3. **Node startup:** The Engine spawns Ray actors for each node with its config, then calls their `setup` methods.
-4. **Training rounds:** For each global round:
-    - The Engine triggers each node’s `round_exec`, which performs local training via the algorithm’s logic.
-    - Communicators handle broadcast of global model parameters and aggregation of local updates.
-    - The Engine gathers metrics from nodes and can perform evaluation or early stopping.
-5. **Termination:** After all rounds complete, communicators are closed and Ray actors shut down. Metrics can be stored or returned to the caller.
+4. ...
+5. **Termination:** After all rounds complete, communicators are closed and Ray actors shut down.
 
 ### Extending the Architecture
 
 - **New algorithm?** Create a subclass of `BaseAlgorithm` and implement the `_train_step` and `_aggregate` hooks.
 
-- **New topology?** Subclass `BaseTopology` and implement `configure_nodes` to return node configurations and communicators.
+- **New topology?** Subclass `BaseTopology` and implement `_setup` to return node configurations.
